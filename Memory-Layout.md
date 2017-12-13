@@ -23,7 +23,9 @@ Some notes about the memory layout.
  - `0x5f25`: pen color
  - `0x5f26`: cursor X
  - `0x5f27`: cursor Y
- - `0x5f28—0x5f31`: camera
+ - `0x5f28—0x5f2c`: camera
+ - `0x5f2c`: ?
+ - `0x5f2d`: mouse support
  - `0x5f31—0x5f34`: fill pattern
 
 ### `0x5f40—0x5f80`: hardware state
