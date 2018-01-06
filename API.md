@@ -1,5 +1,7 @@
 ### Undocumented
 
+  * `_mainloop`
+    * exists as a function inside `_update` and `_draw` but not inside `_init` or in the p8 file
   * `bbsreq`
   * `scoresub`
   * `holdframe`
