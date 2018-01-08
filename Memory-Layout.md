@@ -24,7 +24,14 @@ Some notes about the memory layout.
  - `0x5f26`: cursor X
  - `0x5f27`: cursor Y
  - `0x5f28—0x5f2c`: camera
- - `0x5f2c`: ?
+ - `0x5f2c`: screen mode
+   - 0: 128×128 (standard)
+   - 1: 64×128
+   - 2: 128×64
+   - 3: 64×64
+   - 5: mirror X
+   - 6: mirror Y
+   - 7: mirror X,Y
  - `0x5f2d`: mouse support
  - `0x5f31—0x5f34`: fill pattern
 
